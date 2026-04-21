@@ -1,7 +1,7 @@
 const PaginationContainer = () => {
   return (
     <div className="pt-24">
-      Hello
+      Page 1
     </div>
   );
 };

@@ -1,7 +1,7 @@
 const Filters = () => {
   return (
     <div className="pt-24">
-      Hello
+      Filters To Be Applied
     </div>
   );
 };

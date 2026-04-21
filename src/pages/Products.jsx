@@ -16,7 +16,7 @@ export const loader = async () => {
 const Products = () => {
   return (
     <>
-      <Filters />
+      {/* <Filters /> */}
       <ProductsContainer />
       <PaginationContainer />
     </>

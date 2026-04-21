@@ -44,6 +44,12 @@ const router = createBrowserRouter([
         errorElement: <ErrorElement />,
       },
       {
+        path: "keyzaar",
+        element: <Keyzaar />,
+        loader: productsLoader,
+        errorElement: <ErrorElement />,
+      },
+      {
         path: "cart",
         element: <Cart />,
       },
@@ -66,11 +72,6 @@ const router = createBrowserRouter([
   {
     path: "/register",
     element: <Register />,
-    errorElement: <Error />,
-  },
-  {
-    path: "/keyzaar",
-    element: <Keyzaar />,
     errorElement: <Error />,
   },
 ]);
